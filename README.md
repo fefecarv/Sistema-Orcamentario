@@ -3,8 +3,8 @@
 > Projeto acadêmico para a disciplina **Laboratório de Programação I**.
 
 ## 📖 Sobre o Projeto
-O Ifinance é um sistema de orçamentação digital Integrado consiste no desenvolvimento de uma plataforma web para automatizar, padronizar e gerenciar o processo de elaboração de orçamentos, atualmente realizado por meio de planilhas eletrônicas.
-A proposta é transformar a planilha de orçamento existente em um sistema estruturado, com regras de negócio definidas, validações automáticas e interface amigável, garantindo maior confiabilidade, rastreabilidade e eficiência na construção de propostas orçamentárias.
+O Ifinance é um sistema de orçamentação digital integrado, consistente no desenvolvimento de uma plataforma web para automatizar, padronizar e gerenciar o processo de elaboração de orçamentos, atualmente realizado por meio de planilhas eletrônicas.
+A proposta é transformar a planilha de orçamento existente em um sistema estruturado, com regras de negócio definidas, validações automáticas e interface amigável, garantindo maior confiabilidade, rastreabilidade e eficiência na construção de propostas orçamentárias acadêmicas.
 A digitalização do processo de orçamentação contribuirá para maior transparência, padronização institucional e agilidade na elaboração de propostas, fortalecendo a governança e a capacidade de captação de recursos.
 
 ## ⚙️ Funcionalidades e Requisitos
